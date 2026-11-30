@@ -1,8 +1,9 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab08
+description: nmap으로 포트 스캐닝 후 웹 접속을 해보니 비밀번호가 있었고 개발자 도구에 author 정보가 있었다. RDF
 created: 2026-10-22
-modified: 2026-11-30T17:43:08.294Z
+modified: 2026-11-30T17:48:01.911Z
 published: 2026-10-22
 tags:
   - Windows
@@ -10,8 +11,12 @@ tags:
   - cewl
   - hydra
   - xfreerdp
+  - unquoted
+  - msfvenom
+  - certutil
+  - icacls
+  - localgroup/add
 date: 2026-10-22
-description:
 lab: lab08
 ---
 
