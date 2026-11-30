@@ -2,10 +2,21 @@
 publish: true
 title: 모의해킹 보고서 - lab11
 created: 2026-10-27
-modified: 2026-11-08T15:46:13.915Z
+modified: 2026-11-30T18:52:29.849Z
 published: 2026-10-27
-date: 2026-10-27
 tags:
+  - Windows
+  - Fileupload
+  - php우회
+  - webshell
+  - reverseshell
+  - htaccess
+  - SMB
+  - metasploit
+  - handler
+  - meterpreter
+  - ntauthoritysystem
+date: 2026-10-27
 description:
 lab: lab11
 ---
