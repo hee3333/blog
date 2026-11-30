@@ -1,12 +1,22 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab20
-description: nmap으로 정보 수집 후
+description: nmap으로 정보 수집 후 mirth connet 서비스를 찾아 Lauch Mirth ~ 을 클릭하면 webstart.jnlp 파일이 다운된다. 다운 받은 파일을 확인해보면 Mirth Connect의 버전이 나오고, RCE 취약점이 있다. Poc를 찾아 검증해보면 리버스쉘을 얻을 수 있다. 내부에서 conf 파일을 찾아 확인해보면 DB 정보를 알 수 있고 정보를 토대로 mysql에 접속해 다른 사용자와 해시된 비밀번호를 찾을 수 있다. mirth만의 해시 알고리즘이 있고 크랙킹해주면 비밀번호를 얻을 수 있다. SSH 원격 접속으로 횡적 이동 후 로컬 포트를 확인해보면 54321 포트가 보인다. 이 포트가 어떤 포트인지 조사 하면 알림 코드인데 eval() 안의 템플릿이 해석되게 짜여 있다. 이 코드를 바탕으로 리버스쉘 실행 코드를 짜서 실행해 root 권한 상승에 성공했다.
 created: 2026-11-17
-modified: 2026-11-30T22:52:49.933Z
+modified: 2026-11-30T23:07:09.598Z
 published: 2026-11-17
-date: 2026-11-17
 tags:
+  - Linux
+  - nmap
+  - mirthconnect
+  - jnlp
+  - reverseshell
+  - DB
+  - mysql
+  - algorithm
+  - ssh
+  - eval
+date: 2026-11-17
 lab: lab20
 ---
 
