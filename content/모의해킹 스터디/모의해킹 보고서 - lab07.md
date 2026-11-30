@@ -1,8 +1,9 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab07
+description: gobuster로 정보 수집, 웹의 이미지에 노출된 비밀번호로 SSH 원격 접속. 타 사용자의 개인키로 횡적 이동, nfs의 공백 마운트. /etc/exports 경로에서 확인한 사용자의 홈의 *(rw,no_root_squash) 설정 확인 후 쓰기 가능하게 다시 마운트,
 created: 2026-10-21
-modified: 2026-11-30T17:07:57.979Z
+modified: 2026-11-30T17:13:11.179Z
 published: 2026-10-21
 tags:
   - Linux
@@ -10,8 +11,8 @@ tags:
   - http
   - nfs
   - rootbash
+  - scp
 date: 2026-10-21
-description:
 lab: lab07
 ---
 
