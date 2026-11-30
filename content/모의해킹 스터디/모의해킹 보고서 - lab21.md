@@ -1,12 +1,12 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab21
+description: nmap을 해보니 도메인이 나왔고 gobuster로 가상 호스트 vhost를 찾아보니 flow.helix.htb가 나왔다. hosts 파일에 등록하고 접속해보면 nifi 서비스가 나온다. execute 창을 꺼내 실행 명령을 입력하고
 created: 2026-11-19
-modified: 2026-11-20T18:41:19.873Z
+modified: 2026-11-30T23:10:13.658Z
 published: 2026-11-19
 date: 2026-11-19
 tags:
-description:
 lab: lab21
 ---
 
