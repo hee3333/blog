@@ -6,10 +6,6 @@ modified: 2026-11-07T06:36:29.278Z
 published: 2026-11-07T19:42:41.956Z
 ---
 
-## GitHub 활동
-
-![GitHub 잔디](https://ghchart.rshah.org/40c463/hee3333)
-
 ## 모의해킹과 보안 공부 기록
 
 모의해킹과 보안 실습에서 배운 내용을 정리합니다.
@@ -40,4 +36,6 @@ published: 2026-11-07T19:42:41.956Z
 
 26.07.26 **DIVER OSINT CTF 2026 - 82nd**
 
-![[00. Setting/00. 첨부파일/Pasted image 20261201015309.png]]
+## 직무 교육 수료
+
+![[00. Setting/00. 첨부파일/Pasted image 20261201015318.png]]
