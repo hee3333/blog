@@ -2,16 +2,16 @@
 publish: true
 title: 모의해킹 보고서 - lab01
 description: phpmyadmin4.8.1의 취약점으로 원격접속, sudo -i로 권한 상승 성공
-created: 2026-10-16
-modified: 2026-11-30T19:57:55.307Z
-published: 2026-10-16
+created: 2026-10-16T13:00:00
+modified: 2026-11-30T20:01:46.426Z
+published: 2026-10-16T13:00:00
 tags:
   - Linux
   - phpmyadmin
   - sudo-i
   - gobuster
   - nmap
-date: 2026-10-16
+date: 2026-10-16T13:00:00
 lab: lab01
 ---
 

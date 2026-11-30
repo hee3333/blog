@@ -2,9 +2,9 @@
 publish: true
 title: 모의해킹 보고서 - lab02
 description: Grafana의 취약점으로 접속, SSH의 프라이빗 키를 탈취해 원격 접속, gawk으로 shadow를 읽어 john으로 암호 크랙킹해 권한 탈취
-created: 2026-10-16
-modified: 2026-11-30T19:57:59.640Z
-published: 2026-10-16
+created: 2026-10-16T13:01:00
+modified: 2026-11-30T20:01:56.898Z
+published: 2026-10-16T13:01:00
 tags:
   - Linux
   - grafana
@@ -13,7 +13,7 @@ tags:
   - ssh
   - gobuster
   - nmap
-date: 2026-10-16
+date: 2026-10-16T13:01:00
 lab: lab02
 ---
 
