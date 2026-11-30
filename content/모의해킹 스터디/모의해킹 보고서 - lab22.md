@@ -2,7 +2,7 @@
 publish: true
 title: 모의해킹 보고서 - lab22
 created: 2026-11-20
-modified: 2026-11-30T23:23:11.840Z
+modified: 2026-11-30T23:27:50.446Z
 published: 2026-11-20
 date: 2026-11-20
 tags:
@@ -239,4 +239,15 @@ Security requirements: High
 <br>; **6.1.2 조치방법**
 
 - 패치된 버전의 SMB로 업데이트 한다.
-- 업데이트가 어렵다면 prin
+- 업데이트가 어렵다면 print command 설정에 `%J`를 제거한다.
+
+### 6.1  일반 사용자도 읽기 가능한 크리덴셜 파일
+
+<br> **6.1.1 설명**
+
+- /opt/offsite-backup/rclone.conf 파일에 암호화된 비밀번호가 있었고, 평문화가 가능했다.
+
+<br>; **6.1.2 조치방법**
+
+- 패치된 버전의 SMB로 업데이트 한다.
+- 업데이트가 어렵다면 print command 설정에 `%J`를 제거한다.
