@@ -2,7 +2,7 @@
 publish: true
 title: 모의해킹 보고서 - lab22
 created: 2026-11-20
-modified: 2026-11-30T23:27:50.446Z
+modified: 2026-11-30T23:32:17.897Z
 published: 2026-11-20
 date: 2026-11-20
 tags:
@@ -249,5 +249,15 @@ Security requirements: High
 
 <br>; **6.1.2 조치방법**
 
-- 패치된 버전의 SMB로 업데이트 한다.
-- 업데이트가 어렵다면 print command 설정에 `%J`를 제거한다.
+- 비밀번호가 노출된 파일을 삭제한다.
+- 비밀번호를 변경한다.
+
+### 6.1  쓰기 권한과 wide links가 열린 SMB 공유 폴더
+
+<br> **6.1.1 설명**
+
+- `transfer` 폴더에 쓰기 권한과 `wide links`가 열려 있었고 SSH 키를 넣어 횡적 이동이 가능했다.
+
+<br>; **6.1.2 조치방법**
+
+- `transfer`폴더에 일반 사용자의 쓰기 권한을 없애고 `wide links`를 no로 바꾼다.
