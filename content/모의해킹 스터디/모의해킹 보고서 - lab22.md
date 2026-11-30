@@ -1,12 +1,18 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab22
+description: nmap으로 SMB가 있다는 정보 수집 후 인쇄 서버가 있는 SMB의 취약점으로 리버스쉘을 열어 내부 침투를 한 후 인증 정보를 찾았고 rpcclient로 찾았던 scott으로 SMB 접속이 가능했다. SMB에 쓰기 권한이 있어 marcus의 홈을 마운트 해주고 개인 키를 넣어 scott으로 원격 접속이 가능했다. marcus가 속한 그룹이 소유 그룹이지만 소유자는 root인 서비스를 찾아 키를 복사해 루트의 소유로 만들어 root로 권한 상승이 가능했다.
 created: 2026-11-20
-modified: 2026-11-30T23:43:19.703Z
+modified: 2026-11-30T23:50:37.299Z
 published: 2026-11-20
-date: 2026-11-20
 tags:
-description:
+  - nmap
+  - SMB
+  - rpcclient
+  - sshkeygen
+  - ssh
+  - smbd
+date: 2026-11-20
 lab: lab22
 ---
 
