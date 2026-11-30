@@ -2,9 +2,9 @@
 publish: true
 title: 모의해킹 보고서 - lab09
 description: nmap과 gobuster로 정보 수집을 해서 나온 웹에 RiteCMS 3.0 버전이 있었다. searchsploit으로 취약점을 찾아보니 php 파일을 우회하는 법이 나와있었다. 관리자 페이지에 기본 인증 정보로 접속이 가능했고 /admin.php에 파일 업로드가 가능해 pHp로 확장자를 위조해 웹쉘을 올린 후 리버스쉘을 얻어 내부 침투와 동시에 높은 권한 nt authority\system을 얻었다.
-created: 2026-10-22
-modified: 2026-11-30T18:19:29.439Z
-published: 2026-10-22
+created: 2026-10-22T00:01:00
+modified: 2026-11-30T20:14:33.121Z
+published: 2026-10-22T00:01:00
 tags:
   - Windows
   - RiteCMS
@@ -13,7 +13,7 @@ tags:
   - webshell
   - reverseshell
   - ntauthoritysystem
-date: 2026-10-22
+date: 2026-10-22T00:01:00
 lab: lab09
 ---
 

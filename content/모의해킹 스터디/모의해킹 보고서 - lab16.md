@@ -2,9 +2,9 @@
 publish: true
 title: 모의해킹 보고서 - lab16
 description: 웹에서 다운 받은 Stutted.zip 파일로 Apache struts의 버전을 확인해 취약점을 발견했고, 업로드 경로 밖을 벗어나 이미지 파일로 조작된 JSP 파일이 실행되는 위치를 찾아 리버스쉘을 넣어 내부 침투가 가능했다. 이후 james의 평문 비밀번호가 들어간 파일을 찾았고 james의 비밀번호가 필요 없는 sudo 권한이 있는 tcpdump로 rootbash 교체를 실행해 root 권한 상승을 성공했다.
-created: 2026-11-11
-modified: 2026-11-13T02:44:23.038Z
-published: 2026-11-11
+created: 2026-11-11T00:06:00
+modified: 2026-11-30T20:16:07.481Z
+published: 2026-11-11T00:06:00
 tags:
   - Linux
   - struts
@@ -12,7 +12,7 @@ tags:
   - tomcat
   - tcpdump
   - rootbash
-date: 2026-11-11
+date: 2026-11-11T00:06:00
 lab: lab16
 ---
 

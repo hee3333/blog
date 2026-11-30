@@ -2,9 +2,9 @@
 publish: true
 title: 모의해킹 보고서 - lab14
 description: 익명으로 접근 가능했던 FTP와 그렇게 얻은 계정 정보로 PRTG Network Monitor의 취약점을 공격해 NT AUTHORITY/SYSTEM 권한 탈취 성공
-created: 2026-11-09
-modified: 2026-11-09T06:09:56.999Z
-published: 2026-11-09
+created: 2026-11-09T00:01:00
+modified: 2026-11-30T20:15:58.077Z
+published: 2026-11-09T00:01:00
 tags:
   - Windows
   - PRTGNetMon
@@ -12,7 +12,7 @@ tags:
   - Anonymous
   - github
   - reverseshell
-date: 2026-11-09
+date: 2026-11-09T00:01:00
 lab: lab14
 ---
 

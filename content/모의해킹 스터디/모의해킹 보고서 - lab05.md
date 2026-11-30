@@ -2,9 +2,9 @@
 publish: true
 title: 모의해킹 보고서 - lab05
 description: WPScan으로 wpdiscuz 플러그인을 찾아내고 취약점 버전을 확인 후 취약점을 이용하여 웹쉘, 리버스쉘 올리기. crontab 예약 작업 확인 후 필요한 계정 정보 찾기.  /opt 에서 크리덴셜 파일 찾아서 디코딩, su change. crontab 작업 내용 따라 root의 권한으로 실행되도록 내 로컬 root의 bin/bash를 복사, root.sh 파일을 만들어 실행하도록 하면 root로 권한 상승 성공
-created: 2026-10-20
-modified: 2026-11-30T19:58:06.520Z
-published: 2026-10-20
+created: 2026-10-20T00:01:00
+modified: 2026-11-30T20:14:17.826Z
+published: 2026-10-20T00:01:00
 tags:
   - Linux
   - Wordpress
@@ -20,7 +20,7 @@ tags:
   - gobuster
   - nmap
   - searchsploit
-date: 2026-10-20
+date: 2026-10-20T00:01:00
 lab: lab05
 ---
 

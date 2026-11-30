@@ -2,9 +2,9 @@
 publish: true
 title: 모의해킹 보고서 - lab15
 description: 익명으로 접근 가능했던 FTP와 그렇게 발견한 mdb(Microsoft database)파일로 계정 정보를 얻고 pst 메일 파일을 열어 Telnet 접속, cmdkey /list로 자격 증명 목록에서 Administrator 계정이 있음을 확인하여 runas /savecred로 관리자 권한으로 명령 실행이 가능해졌다.
-created: 2026-11-09
-modified: 2026-11-09T18:53:59.909Z
-published: 2026-11-09
+created: 2026-11-09T00:02:00
+modified: 2026-11-30T20:16:03.399Z
+published: 2026-11-09T00:02:00
 tags:
   - Windows
   - FTP
@@ -24,7 +24,7 @@ tags:
   - SID
   - DPAPI
   - impacket
-date: 2026-11-09
+date: 2026-11-09T00:02:00
 lab: lab15
 ---
 
