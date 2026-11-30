@@ -1,14 +1,27 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab12
-description: nmap과 gobuster로 정보 수집을 해보니 login 페이지가 나왔고, 웹페이지에 힌트가 숨어있었다. 힌트를 토대로 정보를 찾아 비밀번호를 확인 후 로그인 해 스캐너를 끈 후, 또 다른 인증 정보를 확인 하고 xfreerdp로 접속한다. 여권 셀프 체크인 페이지에서 초반에 있던 예약 정보를 입력하고 스캐너 페이지로 가 스캔을 하면 스캐너가 꺼져 있으므로 에러가 뜬다. 에러에 뜨는 url 주소로 가면 C:\ 경로로 접속 되고 mysql-error.log 파일을 조사해 kiosk_app이 실행됨을 알았다. 이 서비스가 실행되는 경로를 찾고 하드 코딩된 인증 정보를 찾으니 root 비밀번호를 찾았고 mysql의 root 계정으로 접속해 SHOW GRANTS로 현재 접속한 root 계정이 권한을 넘겨줄 수 있음을 확인한다. 칼리의 metasploit mysql 폴더에서 dll 파일을 가져와 mysql에서 sys_exec, sys_eval 함수를 등록하면 system 권한으로 실행되어 사용자 정보를 확인했을 때 NT AUTHORITY\SYSTEM으로 권한 상승을 함을 확인할 수 있었다.
+description: nmap과 gobuster로 정보 수집을 해보니 login 페이지가 나왔고, 웹페이지에 힌트가 숨어있었다. 힌트를 토대로 정보를 찾아 비밀번호를 확인 후 로그인 해 스캐너를 끈 후, 또 다른 인증 정보를 확인 하고 xfreerdp로 접속한다. 여권 셀프 체크인 페이지에서 초반에 있던 예약 정보를 입력하고 스캐너 페이지로 가 스캔을 하면 스캐너가 꺼져 있으므로 에러가 뜬다. 에러에 뜨는 url 주소로 가면 C:\ 경로로 접속 되고 powershell 경로를 찾아 실행한다. mysql-error.log 파일을 조사해 kiosk_app이 실행됨을 알았다. 이 서비스가 실행되는 경로를 찾고 하드 코딩된 인증 정보를 찾으니 root 비밀번호를 찾았고 mysql의 root 계정으로 접속해 SHOW GRANTS로 현재 접속한 root 계정이 권한을 넘겨줄 수 있음을 확인한다. 칼리의 metasploit mysql 폴더에서 dll 파일을 가져와 mysql에서 sys_exec, sys_eval 함수를 등록하면 system 권한으로 실행되어 사용자 정보를 확인했을 때 NT AUTHORITY\SYSTEM으로 권한 상승을 함을 확인할 수 있었다.
 created: 2026-11-05
-modified: 2026-11-30T19:12:39.598Z
+modified: 2026-11-30T19:15:12.350Z
 published: 2026-11-05
 tags:
   - nmap
   - gobuster
   - kiosk
+  - powershell
+  - log
+  - getchilditem
+  - getcontent
+  - getciminstance
+  - mysql
+  - root_sh
+  - dll
+  - metasploit
+  - certutil
+  - exec
+  - eval
+  - ntauthoritysystem
 date: 2026-11-05
 lab: lab12
 ---

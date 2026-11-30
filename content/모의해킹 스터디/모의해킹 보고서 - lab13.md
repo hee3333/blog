@@ -1,12 +1,19 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab13
+description: nmap으로 대상 호스트 정보 수집을 하니 smb가 있었고, windows7의 smb 관련된 취약점을 찾으니 ms17-010이 있었다. metasploit으로 meterpreter을 연결해 NT AUTHORITY\SYSTEM 최고 권한을 얻었다.
 created: 2026-11-06
-modified: 2026-11-08T15:52:50.819Z
+modified: 2026-11-30T19:17:56.813Z
 published: 2026-11-06
-date: 2026-11-06
 tags:
-description:
+  - Windows
+  - SMB
+  - ms17010
+  - metasploit
+  - meterpreter
+  - getuid
+  - ntauthoritysystem
+date: 2026-11-06
 lab: lab13
 ---
 
