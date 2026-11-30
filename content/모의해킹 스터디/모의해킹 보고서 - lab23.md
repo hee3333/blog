@@ -2,7 +2,7 @@
 publish: true
 title: 모의해킹 보고서 - lab23
 created: 2026-11-23
-modified: 2026-11-30T23:53:12.179Z
+modified: 2026-11-30T23:53:49.369Z
 published: 2026-11-23
 date: 2026-11-23
 tags:
