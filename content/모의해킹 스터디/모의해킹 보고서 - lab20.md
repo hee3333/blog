@@ -1,12 +1,12 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab20
+description: nmap으로 정보 수집 후
 created: 2026-11-17
-modified: 2026-11-20T16:46:33.874Z
+modified: 2026-11-30T22:52:49.933Z
 published: 2026-11-17
 date: 2026-11-17
 tags:
-description:
 lab: lab20
 ---
 
