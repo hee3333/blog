@@ -1,12 +1,19 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab10
+description: nmap으로 포트 스캐닝을 했을 때 smb가 나와 인증 없이 공유 폴더를 확인해 접속해보니 사용자 이름을 찾을 수 있었고, 하드 코딩된 정보를 찾아 panther 폴더를 조사해보니 비밀번호를 찾을 수 있었다. 찾은 인증 정보로 WinRM으로 접속해 Unquoted service path를 찾으니 xlight FTP server가 있었고 msfvenom으로 관리자 그룹에 사용자를 추가하는 페이로드를 만들어 실행해준다. 일반 사용자가 관리자 그룹에 추가됨을 확인했다.
 created: 2026-10-23
-modified: 2026-11-30T18:22:08.493Z
+modified: 2026-11-30T18:34:08.831Z
 published: 2026-10-23
-date: 2026-10-23
 tags:
-description:
+  - Windows
+  - nmap
+  - SMB
+  - hardcording
+  - WinRM
+  - unquoted
+  - localgroup
+date: 2026-10-23
 lab: lab10
 ---
 
