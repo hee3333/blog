@@ -1,8 +1,9 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab06
+description: gobuster로 웹 정보 수집 후 file upload에 pdf로 위조한 웹쉘을 넣는다. 웹쉘에 리버스쉘을 넣어 내부 침투 후
 created: 2026-10-21
-modified: 2026-11-30T17:26:18.663Z
+modified: 2026-11-30T17:32:45.266Z
 published: 2026-10-21
 tags:
   - Linux
@@ -12,7 +13,6 @@ tags:
   - sudo-l
   - perl
 date: 2026-10-21
-description:
 lab: lab06
 ---
 
