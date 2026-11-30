@@ -2,7 +2,7 @@
 publish: true
 title: 모의해킹 보고서 - lab23
 created: 2026-11-23
-modified: 2026-11-24T14:29:54.992Z
+modified: 2026-11-27T14:50:59.538Z
 published: 2026-11-23
 date: 2026-11-23
 tags:
@@ -142,7 +142,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJsYW5nZmxvdy1ib3QiLCJyb2xlIjoidXN
 
 ![[00. Setting/00. 첨부파일/Pasted image 20261124091950.png]]
 
-![[00. Setting/00. 첨부파일/Pasted image 20261123173207.png]]
+![[00. Setting/00. 첨부파일/Pasted image 20261125090823.png]]
 
 ## 6. 취약점
 
