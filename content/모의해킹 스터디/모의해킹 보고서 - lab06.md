@@ -2,10 +2,16 @@
 publish: true
 title: 모의해킹 보고서 - lab06
 created: 2026-10-21
-modified: 2026-11-08T15:20:42.296Z
+modified: 2026-11-30T17:26:18.663Z
 published: 2026-10-21
-date: 2026-10-21
 tags:
+  - Linux
+  - gobuster
+  - Fileupload
+  - reverseshell
+  - sudo-l
+  - perl
+date: 2026-10-21
 description:
 lab: lab06
 ---
