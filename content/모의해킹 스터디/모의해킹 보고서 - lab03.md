@@ -3,7 +3,7 @@ publish: true
 title: 모의해킹 보고서 - lab03
 description: 계정 없이 접근할 수 있는 SMB에서 찾은 SSH키를 ssh2john으로 해시화, john으로 크랙킹. SSH 원격접속, kdbx 파일을 찾아 keepass2john으로 해시화, john으로 크랙킹. keepass 접속해서 root 비밀번호 탈취, 원격 접속 성공.
 created: 2026-10-17
-modified: 2026-11-30T19:47:44.160Z
+modified: 2026-11-30T19:48:48.203Z
 published: 2026-10-17
 tags:
   - Linux
@@ -20,7 +20,6 @@ tags:
   - nmap
 date: 2026-10-17
 lab: lab03
-postOrder: "1"
 ---
 
 ## 목차
