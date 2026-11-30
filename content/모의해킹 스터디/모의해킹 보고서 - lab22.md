@@ -2,7 +2,7 @@
 publish: true
 title: 모의해킹 보고서 - lab22
 created: 2026-11-20
-modified: 2026-11-30T23:32:17.897Z
+modified: 2026-11-30T23:37:44.049Z
 published: 2026-11-20
 date: 2026-11-20
 tags:
@@ -261,3 +261,13 @@ Security requirements: High
 <br>; **6.1.2 조치방법**
 
 - `transfer`폴더에 일반 사용자의 쓰기 권한을 없애고 `wide links`를 no로 바꾼다.
+
+### 6.1 소유자는 root인데 일반 사용자가 속한 그룹에게 쓰기 권한이 있는 실행 파일
+
+<br> **6.1.1 설명**
+
+- marcus가 operators 그룹에 속해있고 , smbd.service.d 서비스의 소유자가 root이지만 소유 그룹은 operators여서 일반 사용자가 root 소유로 키 복사가 가능했다.
+
+<br>; **6.1.2 조치방법**
+
+- 서비스의 소유 그룹을 엄격하게 제한한다.
