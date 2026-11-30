@@ -1,8 +1,9 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab11
+description: file upload 취약점으로 jpg로 위조한 php를 올리려 했지만 php 실행 정책에 의해 실행이 되지 않는다. .htaccess를 이용해 접근 정책을 바꿔주고, 웹쉘과 리버스쉘로 내부 침투를 한다. windows 버전을 확인하니 smb 취약점이 있어, metasploit으로 reverse tcp handler를 열어 meterpreter로 연결한다. getuid로 서버 사용자이름을 조사하면 NT AUTHORITY\SYSTEM으로, 최고 권한을 얻었다.
 created: 2026-10-27
-modified: 2026-11-30T18:52:29.849Z
+modified: 2026-11-30T18:56:24.268Z
 published: 2026-10-27
 tags:
   - Windows
@@ -17,7 +18,6 @@ tags:
   - meterpreter
   - ntauthoritysystem
 date: 2026-10-27
-description:
 lab: lab11
 ---
 
