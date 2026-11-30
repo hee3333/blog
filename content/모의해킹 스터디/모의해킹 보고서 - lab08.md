@@ -1,9 +1,9 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab08
-description: nmap으로 포트 스캐닝 후 웹 접속을 해보니 비밀번호가 있었고 개발자 도구에 author 정보가 있었다. xfreerdp3으로 rdp 원격 데스크탑으로 접속. unquaoted service path를 찾아 icacls로 권한 확인. msfvenom으로 페이로드를 만든 후 certutil로 다운해 재시작
+description: nmap으로 포트 스캐닝 후 웹 접속을 해보니 비밀번호가 있었고 개발자 도구에 author 정보가 있었다. xfreerdp3으로 rdp 원격 데스크탑으로 접속. unquaoted service path를 찾아 icacls로 권한 확인. msfvenom으로 페이로드를 만든 후 certutil로 다운해 서비스 재시작, 관리자 그룹에 사용자 들어감을 확인
 created: 2026-10-22
-modified: 2026-11-30T17:52:46.249Z
+modified: 2026-11-30T17:53:24.564Z
 published: 2026-10-22
 tags:
   - Windows
