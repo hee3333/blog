@@ -2,16 +2,16 @@
 publish: true
 title: 모의해킹 보고서 - lab17
 description: 8080 포트의 톰캣에 /manager 주소가 있었고, 인증 정보가 노출 되어 있었다. 로그인해 WAR 파일로 리버스쉘을 업로드해 NT AUTHORITY/SYSTEM 권한을 탈취할 수 있었다.
-created: 2026-11-06T00:07:00
-modified: 2026-11-30T20:16:37.659Z
-published: 2026-11-06T00:07:00
+created: 2026-11-11T00:07:00
+modified: 2026-11-30T20:25:02.916Z
+published: 2026-11-11T00:07:00
 tags:
   - Windows
   - tomcat
   - manager
   - WAR
   - reverseshell
-date: 2026-11-06T00:07:00
+date: 2026-11-11T00:07:00
 lab: lab17
 ---
 
@@ -29,7 +29,7 @@ _11월 6일 보고서가 누락되어 lab17로 이어서 적는다_
 
 ## 1. 개요
 
-본 보고서는 2026년 11월 6일에 진행된 lab17에 대한 모의해킹 보고서이다.
+본 보고서는 2026년 11월 11일에 진행된 lab17에 대한 모의해킹 보고서이다.
 
 ## 2. 총평
 
