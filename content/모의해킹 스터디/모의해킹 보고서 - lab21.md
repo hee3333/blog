@@ -1,12 +1,20 @@
 ---
 publish: true
 title: 모의해킹 보고서 - lab21
-description: nmap을 해보니 도메인이 나왔고 gobuster로 가상 호스트 vhost를 찾아보니 flow.helix.htb가 나왔다. hosts 파일에 등록하고 접속해보면 nifi 서비스가 나온다. execute 창을 꺼내 실행 명령을 입력하고
+description: nmap을 해보니 도메인이 나왔고 gobuster로 가상 호스트 vhost를 찾아보니 flow.helix.htb가 나왔다. hosts 파일에 등록하고 접속해보면 nifi 서비스가 나온다. execute 창을 꺼내 리버스쉘 실행 명령을 입력하면 쉘을 얻을 수 있다. operator의 개인키를 찾아 SSH로 횡적 이동을 해준 다음 가이드북과 이미지를 조사해보면 가이드북에 비밀번호가 걸려있다. pdf2john으로 해시 추출, 크랙킹을 해주면 비밀번호가 나오고 내용을 조사하면 OPC UA에서 관리창을 띄우는 방법에 대해 써있다. operator는 인증 없이 실행 가능한 sudo  명령어가 있고, 관리창을 띄우는 조건을 확인해 맞춰주면 root로 권한 상승이 가능하다.
 created: 2026-11-19
-modified: 2026-11-30T23:10:13.658Z
+modified: 2026-11-30T23:16:03.535Z
 published: 2026-11-19
-date: 2026-11-19
 tags:
+  - nmap
+  - gobuster
+  - vhost
+  - nifi
+  - pdf2john
+  - john
+  - opc_ua
+  - sudo-l
+date: 2026-11-19
 lab: lab21
 ---
 
