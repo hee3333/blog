@@ -2,7 +2,7 @@
 publish: true
 title: 모의해킹 보고서 - lab22
 created: 2026-11-20
-modified: 2026-11-26T04:08:44.901Z
+modified: 2026-11-30T23:23:11.840Z
 published: 2026-11-20
 date: 2026-11-20
 tags:
@@ -230,12 +230,13 @@ Exploitation: High
 Security requirements: High
 ```
 
-### 6.1  
+### 6.1  인쇄 하위 시스템을 겨냥한 SMB의 취약점
 
 <br> **6.1.1 설명**
 
--
+- SMB에 인새 서브 시스템 원격 코드 실행 취약점 CVE-2026-4480이 있었고 이 취약점으로 내부 침투가 가능했다.
 
 <br>; **6.1.2 조치방법**
 
--
+- 패치된 버전의 SMB로 업데이트 한다.
+- 업데이트가 어렵다면 prin
