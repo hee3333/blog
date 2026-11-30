@@ -2,10 +2,15 @@
 publish: true
 title: 모의해킹 보고서 - lab08
 created: 2026-10-22
-modified: 2026-11-08T15:34:03.532Z
+modified: 2026-11-30T17:43:08.294Z
 published: 2026-10-22
-date: 2026-10-22
 tags:
+  - Windows
+  - bruteforce
+  - cewl
+  - hydra
+  - xfreerdp
+date: 2026-10-22
 description:
 lab: lab08
 ---
