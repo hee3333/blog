@@ -2,7 +2,7 @@
 publish: true
 title: 모의해킹 보고서 - lab23
 created: 2026-11-23
-modified: 2026-11-30T23:53:49.369Z
+modified: 2026-12-01T00:01:36.893Z
 published: 2026-11-23
 date: 2026-11-23
 tags:
@@ -94,9 +94,14 @@ api 주소를 열거해본다.
 curl -ksS https://flow.fireflow.htb/api/v1/version
 ```
 
+langflow의 버전을 알아보니 1.8.2가 나왔다.
+
 ![[00. Setting/00. 첨부파일/Pasted image 20261123101733.png]]
+CVE-2026-33017 취약점이 있다.
 
 ![[00. Setting/00. 첨부파일/Pasted image 20261123102617.png]]
+
+flow.fireflow.htb
 
 ![[00. Setting/00. 첨부파일/Pasted image 20261123102837.png]]
 
