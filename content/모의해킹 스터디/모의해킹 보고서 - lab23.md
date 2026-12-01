@@ -2,7 +2,7 @@
 publish: true
 title: 모의해킹 보고서 - lab23
 created: 2026-11-23
-modified: 2026-12-01T00:01:36.893Z
+modified: 2026-12-01T00:08:10.635Z
 published: 2026-11-23
 date: 2026-11-23
 tags:
@@ -101,17 +101,19 @@ CVE-2026-33017 취약점이 있다.
 
 ![[00. Setting/00. 첨부파일/Pasted image 20261123102617.png]]
 
-flow.fireflow.htb
+`flow.fireflow.htb`에 접속해 제일 눈에 띄는 버튼을 클릭하면 /playground와 flow\_id가 보인다.
 
 ![[00. Setting/00. 첨부파일/Pasted image 20261123102837.png]]
 
-![[00. Setting/00. 첨부파일/Pasted image 20261123103252.png]]
+취약점에 대한 poc를 다운 받는다.
 
-![[00. Setting/00. 첨부파일/Pasted image 20261123103208.png]]
+![[00. Setting/00. 첨부파일/Pasted image 20261123103252.png]]
 
 ![[00. Setting/00. 첨부파일/Pasted image 20261123103236.png]]
 
 ![[00. Setting/00. 첨부파일/Pasted image 20261123103859.png]]
+
+exploit
 
 ![[00. Setting/00. 첨부파일/Pasted image 20261123103926.png]]
 
