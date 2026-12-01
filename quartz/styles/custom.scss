@@ -627,14 +627,7 @@ ul.section-ul .section-li ul.tags {
   overflow: hidden;
 }
 
-/*목차 스크롤바 없앰*/
-.sidebar.right .toc,
-.sidebar.right .toc ul.toc-content,
-.sidebar.right .toc ul.toc-content.overflow {
-  height: auto !important;
-  max-height: none !important;
-  overflow: visible !important;
-}
+
 
 .sidebar.right .toc ul.toc-content a {
   white-space: normal;
