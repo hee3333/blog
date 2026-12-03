@@ -28,6 +28,12 @@ published: 2026-11-07T19:42:41.956Z
 
 26.09.07 **IT 인프라 보안 11기 부트캠프 수료** - (주)이스트소프트
 
+## 시험 합격증
+
+![[00. Setting/00. 첨부파일/Pasted image 20261203225145.png]]
+
+26.12.03 **BHPT 시험 합격**
+
 ## CTF 참가 내역
 
 ![[00. Setting/00. 첨부파일/deadface-ctf-2026-competitor.png|184]] ![[00. Setting/00. 첨부파일/Pasted image 20261109012133.png|268]]
